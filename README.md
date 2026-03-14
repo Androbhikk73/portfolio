@@ -24,7 +24,7 @@ A high-performance, minimalist portfolio engineered to showcase 8+ years of tech
 1. **Clone the repository:**
 
    ```bash
-   git clone [https://github.com/your-username/portfolio.git](https://github.com/your-username/portfolio.git)
+   git clone https://github.com/Androbhikk73/portfolio.git
    ```
 
 2. **Install Dependencies (using Node 20+):**

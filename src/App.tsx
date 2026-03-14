@@ -6,8 +6,8 @@ if (typeof window !== "undefined") {
   };
 }
 
-import { Suspense, useRef, useState } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
+import { Suspense, useState } from "react";
+import { Canvas } from "@react-three/fiber";
 import { PerspectiveCamera } from "@react-three/drei";
 import {
   Github,
@@ -17,7 +17,6 @@ import {
   Cpu,
   Globe,
   Send,
-  Stars,
   CheckCircle,
 } from "lucide-react";
 import { Scene } from "./Scene";
